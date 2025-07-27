@@ -1,6 +1,6 @@
 # Project T
 
-An IDS project.
+My first cybersecurity project.
 
 ## Prerequisites
 
