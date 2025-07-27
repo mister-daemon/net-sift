@@ -1,6 +1,6 @@
 # Project T
 
-A Bolt-based Node.js/TypeScript project.
+An IDS project.
 
 ## Prerequisites
 
