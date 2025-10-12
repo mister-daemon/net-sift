@@ -74,7 +74,7 @@ for (int i = 0; i < packet_count; i++) {
     printf("[PACKET] %s → %s:%u\n",
            packet_buffer[i].source_ip,
            packet_buffer[i].destination_ip,
-           packet_buffer[i].destination_port);
+           packet_buffer[i].dest_port);
 }
 printf("[POST] Sending to analyzer.php ...\n");
 
